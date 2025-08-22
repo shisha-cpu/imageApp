@@ -313,3 +313,39 @@ background-color: #fff;
 .hidden {
   display: none !important;
 }
+
+/* Контейнер для логотипа */
+.logo-container {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 10;
+}
+
+.logo {
+  max-width: 120px; /* Настройте размер по необходимости */
+  height: auto;
+}
+
+/* Адаптивность для логотипа */
+@media screen and (max-width: 1508px) {
+  .logo-container {
+    top: 10px;
+    left: 10px;
+  }
+  
+  .logo {
+    max-width: 80px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .logo-container {
+    top: 5px;
+    left: 5px;
+  }
+  
+  .logo {
+    max-width: 60px;
+  }
+}
