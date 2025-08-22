@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Программа мероприятия</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="container">
+    <img src="./snapedit_1755789649580.jpeg" class="mainImg" alt="">
+    
+    <!-- Ссылки сверху справа -->
+    <div class="linksTop links top-right">
+      <a href="#" data-speakers="1">Спикеры 1 день</a>
+      <a href="#" data-speakers="2">Спикеры 2 день</a>
+      <a href="#" data-speakers="3">Спикеры 3 день</a>
+      <a href="#" data-speakers="4">Спикеры 4 день</a>
+      <a href="#" data-speakers="5">Спикеры 5 день</a>
+    </div>
+
+    <!-- Ссылки снизу справа -->
+    <div class="links bottom-right">
+      <a href="#" data-day="1">День 1</a>
+      <a href="#" data-day="2">День 2</a>
+      <a href="#" data-day="3">День 3</a>
+      <a href="#" data-day="4">День 4</a>
+      <a href="#" data-day="5">День 5</a>
+    </div>
+  <div class="links left-links bottom-left">
+      <a href="#" data-target="stuck-owner">Владелец "в ступоре"</a>
+      <a href="#" data-target="main-rescuer">Главный "спасатель"</a>
+      <a href="#" data-target="specialist-to-business">Специалист в бизнес</a>
+      <a href="#" data-target="drowning-online">Тонущий в рутине</a>
+    </div>
+    
+    <!-- Кнопка Хочу по центру снизу -->
+    <div class="want-button-container">
+      <button class="want-button"><img src="/button.png" alt=""></button>
+    </div>
+<div id="modal-stuck-owner" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Для кого это?</h2>
+        <p>1. Владелец бизнеса, который «застрял» на одном уровне дохода (который создал рабочий продукт, но не может нарастить клиентскую базу)</p>
+      </div>
+    </div>
+
+    <div id="modal-main-rescuer" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Для кого это?</h2>
+        <p>2. Вы — главный «спасатель» в своем деле: без вас ничего не работает, а отпуск превращается в кошмар (не можете выделить на стратегию время в ежедневной рутине).</p>
+      </div>
+    </div>
+
+    <div id="modal-specialist-to-business" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Для кого это?</h2>
+        <p>3. Частный специалист (коуч, дизайнер, юрист, психолог), который хочет превратить свою практику в системный бизнес с сотрудниками.</p>
+      </div>
+    </div>
+
+    <div id="modal-drowning-online" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Для кого это?</h2>
+        <p>4. Владелец интернет-магазина, который тонет в рутине и не может выстроить эффективные процессы и маркетинг.</p>
+      </div>
+    </div>
+    <!-- Модальные окна для дней -->
+    <div id="modal-day1" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>День 1 — Распаковка, делегирование и ИИ-автоматизация</h2>
+        <div class="modal-section">
+          <h3>Первый блок</h3>
+          <ul>
+            <li>Открытие: цели лагеря, правила, быстрый опрос «3 боли».</li>
+            <li>Психологическая распаковка: ценности, роли, барьеры делегирования → карта сильных сторон.</li>
+            <li>Стиль управления: матрица делегирования → список функций на передачу на ближайшие 14 дней.</li>
+          </ul>
+          <p><strong>Обед/нетворкинг</strong></p>
+        </div>
+        
+        <div class="modal-section">
+          <h3>Второй блок</h3>
+          <ul>
+            <li>Карта бизнес‑процессов: лиды → продажа → исполнение → деньги → повторные продажи.</li>
+            <li>ИИ в управлении: определяем, что автоматизируем уже сейчас → реестр задач под ИИ (10–15 пунктов).</li>
+            <li>План делегирования и авто, доска задач в системе.</li>
+          </ul>
+          <p><strong>Перерыв</strong></p>
+        </div>
+        
+        <div class="modal-section">
+          <h3>Третий блок</h3>
+          <ul>
+            <li>Индивидуальные мини‑сессии (психолог + управленец): корректировка планов, снятие блоков.</li>
+            <li>«Мост» на следующие дни: ТЗ для дня ИИ/продаж, Instagram‑маркетинга, финансов/инвестиций, личной этики.</li>
+            <li>Питч‑круг: «5 задач ИИ + 5 задач делегирования на 14 дней», фиксация обязательств и мини‑домашка на утро.</li>
+          </ul>
+        </div>
+        
+        <div class="modal-section">
+          <h3>Артефакты дня</h3>
+          <ul>
+            <li>Карта сильных сторон и управленческих рисков.</li>
+            <li>Карта процессов бизнеса.</li>
+            <li>Матрица делегирования (14 дней).</li>
+            <li>Реестр задач под ИИ/автоматизацию.</li>
+            <li>Доска задач.</li>
+            <li>ТЗ на 26–29 августа для работы со спикерами и ИИ.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-day2" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>День 2 — ИИ, право и продажи</h2>
+        <p>Продолжаем распаковку: осваиваем ключевые ИИ‑инструменты и сразу применяем их к проектам. Закрывает правовые нюансы. Практика: дорабатываем оффер с ИИ, настраиваем воронку и считаем продажи. Основа для завтрашней упаковки.</p>
+      </div>
+    </div>
+
+    <div id="modal-day3" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>День 3 — Превращаем ценность в спрос. Маркетинг, упаковка и продажи.</h2>
+        <p>Собрать работающую маркетинговую систему на базе «распаковки» (День 1) и инструментов ИИ/продаж (День 2).</p>
+      </div>
+    </div>
+
+    <div id="modal-day4" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>День 4</h2>
+        <p>Информация о четвертом дне будет доступна позже.</p>
+      </div>
+    </div>
+
+    <div id="modal-day5" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>День 5</h2>
+        <p>Информация о пятом дне будет доступна позже.</p>
+      </div>
+    </div>
+
+    <!-- Модальные окна для спикеров -->
+    <div id="modal-speakers1" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Спикеры первого дня</h2>
+        <div class="speakers-container">
+          <div class="speaker">
+            <img src="./speakers/1.jpg" alt="Михаил">
+            <p>Михаил</p>
+          </div>
+          <div class="speaker">
+            <img src="./speakers/2.jpg" alt="Гузаль">
+            <p>Гузаль</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-speakers2" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Спикеры второго дня</h2>
+        <div class="speakers-container">
+          <div class="speaker">
+            <img src="./speakers/3.jpg" alt="Алмаз">
+            <p>Алмаз</p>
+          </div>
+          <div class="speaker">
+            <img src="./speakers/9.jpg" alt="Елена">
+            <p>Елена</p>
+          </div>
+          <div class="speaker">
+            <img src="./speakers/5.jpg" alt="Максим">
+            <p>Максим</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-speakers3" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Спикеры третьего дня</h2>
+        <div class="speakers-container">
+          <div class="speaker">
+            <img src="./speakers/6.jpg" alt="Тимур">
+            <p>Тимур</p>
+          </div>
+          <div class="speaker">
+            <img src="./speakers/1.jpg" alt="Михаил">
+            <p>Михаил</p>
+          </div>
+          <div class="speaker">
+            <img src="./speakers/5.jpg" alt="Максим">
+            <p>Максим</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-speakers4" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Спикеры четвертого дня</h2>
+        <div class="speakers-container">
+          <div class="speaker">
+            <img src="./speakers/7.jpg" alt="Татьяна">
+            <p>Татьяна</p>
+          </div>
+          <div class="speaker">
+            <img src="./speakers/8.jpg" alt="Донат">
+            <p>Донат</p>
+          </div>
+          <div class="speaker">
+            <img src="./speakers/1.jpg" alt="Михаил">
+            <p>Михаил</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-speakers5" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Спикеры пятого дня</h2>
+        <div class="speakers-container">
+          <div class="speaker">
+            <img src="./speakers/4.jpg" alt="Евгения">
+            <p>Евгения</p>
+          </div>
+          <div class="speaker">
+            <img src="./speakers/1.jpg" alt="Михаил">
+            <p>Михаил</p>
+          </div>
+          <div class="speaker">
+            <img src="./speakers/5.jpg" alt="Максим">
+            <p>Максим</p>
+          </div>
+          <div class="speaker">
+            <img src="./speakers/2.jpg" alt="Гузаль">
+            <p>Гузаль</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Модальное окно для кнопки Хочу с новой формой -->
+    <div id="modal-want" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Заявка на участие</h2>
+        <form action="https://api.web3forms.com/submit" method="POST" class="want-form">
+          <!-- Replace with your Access Key -->
+          <input type="hidden" name="access_key" value="6506dabf-a9b4-4f43-8299-909148049b6e">
+
+          <!-- Form Inputs. Each input must have a name="" attribute -->
+          <div class="form-group">
+            <label for="name">Ваше имя:</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="message">Сообщение:</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+
+          <!-- Honeypot Spam Protection -->
+          <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+          <!-- Custom Confirmation / Success Page -->
+          <!-- <input type="hidden" name="redirect" value="https://mywebsite.com/thanks.html"> -->
+
+          <button type="submit" class="submit-button">Отправить заявку</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,315 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  max-height: 100svh;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  position: relative;
+  display: inline-block;
+  width: 90vw; /* картинка занимает 90% ширины экрана */
+  margin:  0 auto;
+}
+
+.mainImg {
+  width: 100%;
+  display: block;
+  margin-left: 4%;
+}
+
+/* Общие стили ссылок */
+.links {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+}
+
+.links a {
+  font-family: "Edu NSW ACT Cursive", cursive;
+  color: rgb(77, 74, 74);
+  padding: 6% 0%;
+  text-decoration: none;
+  border-radius: 0.5vw;
+  font-size: 1.1vw; /* масштабируемый размер */
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.linksTop a {
+  padding: 3% 0%;
+}
+
+.links a:hover {
+  color: rgb(0, 0, 0);
+}
+
+/* Сверху справа (20% от верха, 5% от правого края) */
+.top-right {
+  top: 16%;
+  right: 0%;
+}
+
+/* Снизу справа (10% от низа, 5% от правого края) */
+.bottom-right {
+  bottom: 30%;
+  right: 0%;
+}
+
+/* Кнопка Хочу по центру снизу */
+.want-button-container {
+  position: absolute;
+  bottom: 12svh;
+  left: 55%;
+  transform: translateX(-50%);
+  z-index: 100;
+
+}
+
+.want-button {
+background-color: #fff;
+  color: white;
+  border: none;
+
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+  font-family: "Edu NSW ACT Cursive", cursive;
+}
+.want-button img{
+    max-width: 15svw;
+}
+/* Снизу слева (30% от низа, 5% от левого края) */
+.bottom-left {
+  bottom: 36%;
+  left: 6%;
+}
+.left-links a{
+     padding: 3% 0%;
+
+}
+
+
+/* Стили модального окна */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+  background-color: #fefefe;
+  margin: 5% auto;
+  padding: 25px;
+  border: 1px solid #888;
+  width: 80%;
+  max-width: 800px;
+  border-radius: 10px;
+  position: relative;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  position: absolute;
+  right: 20px;
+  top: 10px;
+}
+
+.close:hover,
+.close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.modal-section {
+  margin-bottom: 20px;
+}
+
+.modal-section h3 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.modal-section ul {
+  padding-left: 20px;
+  margin-bottom: 15px;
+}
+
+.modal-section li {
+  margin-bottom: 8px;
+}
+
+/* Стили для контейнера спикеров */
+.speakers-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.speaker {
+  text-align: center;
+  width: 150px;
+}
+
+.speaker img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+  border: 3px solid #ddd;
+}
+
+.speaker p {
+  font-weight: bold;
+  font-family: "Edu NSW ACT Cursive", cursive;
+}
+
+/* Стили для формы */
+.want-form {
+  margin-top: 20px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #ff6b6b;
+}
+
+.submit-button {
+  background: linear-gradient(45deg, #ff6b6b, #ff8e53);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.submit-button:hover {
+  background: linear-gradient(45deg, #ff5252, #ff7b38);
+}
+
+/* Адаптивность для мобильных устройств */
+@media screen and (max-width: 1508px) {
+  .modal-content {
+    width: 95%;
+    margin: 10% auto;
+    padding: 15px;
+  }
+  
+  .links a {
+    font-size: 1.5vw;
+    padding: 1% 0;
+  }
+  .top-right {
+  top: 15%;
+  right: -3%;
+}
+
+  .bottom-left{
+      bottom: 36%;
+  left: 2%;
+  }
+  .speakers-container {
+    gap: 15px;
+  }
+  
+  .speaker {
+    width: 120px;
+  }
+  
+  .speaker img {
+    width: 100px;
+    height: 100px;
+  }
+  
+
+}
+
+@media screen and (max-width: 480px) {
+  .speakers-container {
+    gap: 10px;
+  }
+  
+  .speaker {
+    width: 100px;
+  }
+  
+  .speaker img {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .want-button {
+    padding: 10px 25px;
+    font-size: 1.1rem;
+  }
+  
+  .want-button-container {
+    bottom: 8%;
+  }
+}
+
+/* Стили для textarea */
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  min-height: 120px;
+  resize: vertical;
+  transition: border-color 0.3s;
+  font-family: inherit;
+}
+
+.form-group textarea:focus {
+  outline: none;
+  border-color: #ff6b6b;
+}
+
+/* Скрытое поле для защиты от спама */
+.hidden {
+  display: none !important;
+}
