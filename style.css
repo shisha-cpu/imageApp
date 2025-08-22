@@ -349,3 +349,36 @@ background-color: #fff;
     max-width: 60px;
   }
 }
+/* Стили для политики конфиденциальности */
+.privacy-policy {
+  position: absolute;
+  bottom: 20px;
+  left: 54%;
+  transform: translateX(-50%);
+  z-index: 10;
+  text-align: center;
+}
+
+.privacy-policy a {
+  color: #666;
+  font-size: 14px;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  transition: color 0.3s ease;
+}
+
+.privacy-policy a:hover {
+  color: #000;
+  text-decoration: underline;
+}
+
+/* Адаптивность для мобильных устройств */
+@media screen and (max-width: 768px) {
+  .privacy-policy {
+    bottom: 5px;
+  }
+  
+  .privacy-policy a {
+    font-size: 10px;
+  }
+}
